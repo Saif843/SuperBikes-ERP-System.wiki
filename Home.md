@@ -27,6 +27,14 @@ Check the quality of code on code climate
 Adding multi line comments and single line comments by keeping in mind of more refinement in classes and functions 
 
 
+Refrences
+
+https://docs.google.com/document/d/1lXDQFwiyWva_pVsbKukm0kqkkawEtJLw/edit#heading=h.gjdgxs
+https://github.com/DeveloperComsats
+https://fivemuskeeteer.atlassian.net/jira/people/team/81424c02-f246-4f28-93ee-a334383eb87b
+https://app.embold.io/integration/gh
+
+
 
 
 
